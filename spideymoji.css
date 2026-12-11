@@ -41,7 +41,13 @@
     }
 
     .spidey-eyes {
-        fill: #fff;
+        .spidey-eyes-outline {
+            fill: #000;
+        }
+
+        .spidey-eyes-fill {
+            fill: #fff;
+        }
     }
 }
 
